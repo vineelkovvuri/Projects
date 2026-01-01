@@ -1,0 +1,9 @@
+D:\repos\Projects\ExtensibleDesktopSearch\ExtensibleDesktopSearch\IEDSInterface\bin\Debug\net10.0\IEDSInterface.deps.json
+D:\repos\Projects\ExtensibleDesktopSearch\ExtensibleDesktopSearch\IEDSInterface\bin\Debug\net10.0\IEDSInterface.dll
+D:\repos\Projects\ExtensibleDesktopSearch\ExtensibleDesktopSearch\IEDSInterface\bin\Debug\net10.0\IEDSInterface.pdb
+D:\repos\Projects\ExtensibleDesktopSearch\ExtensibleDesktopSearch\IEDSInterface\obj\Debug\net10.0\IEDSInterface.GeneratedMSBuildEditorConfig.editorconfig
+D:\repos\Projects\ExtensibleDesktopSearch\ExtensibleDesktopSearch\IEDSInterface\obj\Debug\net10.0\IEDSInterface.csproj.CoreCompileInputs.cache
+D:\repos\Projects\ExtensibleDesktopSearch\ExtensibleDesktopSearch\IEDSInterface\obj\Debug\net10.0\IEDSInterface.dll
+D:\repos\Projects\ExtensibleDesktopSearch\ExtensibleDesktopSearch\IEDSInterface\obj\Debug\net10.0\refint\IEDSInterface.dll
+D:\repos\Projects\ExtensibleDesktopSearch\ExtensibleDesktopSearch\IEDSInterface\obj\Debug\net10.0\IEDSInterface.pdb
+D:\repos\Projects\ExtensibleDesktopSearch\ExtensibleDesktopSearch\IEDSInterface\obj\Debug\net10.0\ref\IEDSInterface.dll

@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "tYdt246/ois=",
+  "success": true,
+  "projectFilePath": "D:\\repos\\Projects\\ExtensibleDesktopSearch\\ExtensibleDesktopSearch\\Lucene.Net\\Lucene.Net-2.0.0.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\vineelko\\.nuget\\packages\\system.configuration.configurationmanager\\8.0.0\\system.configuration.configurationmanager.8.0.0.nupkg.sha512",
+    "C:\\Users\\vineelko\\.nuget\\packages\\system.diagnostics.eventlog\\8.0.0\\system.diagnostics.eventlog.8.0.0.nupkg.sha512",
+    "C:\\Users\\vineelko\\.nuget\\packages\\system.security.cryptography.protecteddata\\8.0.0\\system.security.cryptography.protecteddata.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

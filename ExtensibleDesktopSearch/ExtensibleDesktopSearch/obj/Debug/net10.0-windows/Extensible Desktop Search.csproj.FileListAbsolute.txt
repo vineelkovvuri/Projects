@@ -1,0 +1,14 @@
+D:\repos\Projects\ExtensibleDesktopSearch\ExtensibleDesktopSearch\obj\Debug\net10.0-windows\Extensible Desktop Search.csproj.AssemblyReference.cache
+D:\repos\Projects\ExtensibleDesktopSearch\ExtensibleDesktopSearch\obj\Debug\net10.0-windows\ExtensibleDesktopSearch.AudioTagEditor.resources
+D:\repos\Projects\ExtensibleDesktopSearch\ExtensibleDesktopSearch\obj\Debug\net10.0-windows\ExtensibleDesktopSearch.AllFilesUserControl.resources
+D:\repos\Projects\ExtensibleDesktopSearch\ExtensibleDesktopSearch\obj\Debug\net10.0-windows\ExtensibleDesktopSearch.AudioUserControl.resources
+D:\repos\Projects\ExtensibleDesktopSearch\ExtensibleDesktopSearch\obj\Debug\net10.0-windows\ExtensibleDesktopSearch.DocumentsUserControl.resources
+D:\repos\Projects\ExtensibleDesktopSearch\ExtensibleDesktopSearch\obj\Debug\net10.0-windows\ExtensibleDesktopSearch.EmailUserControl.resources
+D:\repos\Projects\ExtensibleDesktopSearch\ExtensibleDesktopSearch\obj\Debug\net10.0-windows\ExtensibleDesktopSearch.PicturesUserControl.resources
+D:\repos\Projects\ExtensibleDesktopSearch\ExtensibleDesktopSearch\obj\Debug\net10.0-windows\ExtensibleDesktopSearch.SettingsUserControl.resources
+D:\repos\Projects\ExtensibleDesktopSearch\ExtensibleDesktopSearch\obj\Debug\net10.0-windows\ExtensibleDesktopSearch.VideoUserControl.resources
+D:\repos\Projects\ExtensibleDesktopSearch\ExtensibleDesktopSearch\obj\Debug\net10.0-windows\ExtensibleDesktopSearch.MainForm.resources
+D:\repos\Projects\ExtensibleDesktopSearch\ExtensibleDesktopSearch\obj\Debug\net10.0-windows\ExtensibleDesktopSearch.Properties.Resources.resources
+D:\repos\Projects\ExtensibleDesktopSearch\ExtensibleDesktopSearch\obj\Debug\net10.0-windows\Extensible Desktop Search.csproj.GenerateResource.cache
+D:\repos\Projects\ExtensibleDesktopSearch\ExtensibleDesktopSearch\obj\Debug\net10.0-windows\Extensible Desktop Search.GeneratedMSBuildEditorConfig.editorconfig
+D:\repos\Projects\ExtensibleDesktopSearch\ExtensibleDesktopSearch\obj\Debug\net10.0-windows\Extensible Desktop Search.csproj.CoreCompileInputs.cache

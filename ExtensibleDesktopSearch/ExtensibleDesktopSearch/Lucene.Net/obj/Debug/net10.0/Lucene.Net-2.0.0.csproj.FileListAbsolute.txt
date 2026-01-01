@@ -1,0 +1,10 @@
+D:\repos\Projects\ExtensibleDesktopSearch\ExtensibleDesktopSearch\Lucene.Net\bin\Debug\net10.0\Lucene.Net.deps.json
+D:\repos\Projects\ExtensibleDesktopSearch\ExtensibleDesktopSearch\Lucene.Net\bin\Debug\net10.0\Lucene.Net.dll
+D:\repos\Projects\ExtensibleDesktopSearch\ExtensibleDesktopSearch\Lucene.Net\bin\Debug\net10.0\Lucene.Net.pdb
+D:\repos\Projects\ExtensibleDesktopSearch\ExtensibleDesktopSearch\Lucene.Net\obj\Debug\net10.0\Lucene.Net-2.0.0.csproj.AssemblyReference.cache
+D:\repos\Projects\ExtensibleDesktopSearch\ExtensibleDesktopSearch\Lucene.Net\obj\Debug\net10.0\Lucene.Net-2.0.0.GeneratedMSBuildEditorConfig.editorconfig
+D:\repos\Projects\ExtensibleDesktopSearch\ExtensibleDesktopSearch\Lucene.Net\obj\Debug\net10.0\Lucene.Net-2.0.0.csproj.CoreCompileInputs.cache
+D:\repos\Projects\ExtensibleDesktopSearch\ExtensibleDesktopSearch\Lucene.Net\obj\Debug\net10.0\Lucene.Net.dll
+D:\repos\Projects\ExtensibleDesktopSearch\ExtensibleDesktopSearch\Lucene.Net\obj\Debug\net10.0\refint\Lucene.Net.dll
+D:\repos\Projects\ExtensibleDesktopSearch\ExtensibleDesktopSearch\Lucene.Net\obj\Debug\net10.0\Lucene.Net.pdb
+D:\repos\Projects\ExtensibleDesktopSearch\ExtensibleDesktopSearch\Lucene.Net\obj\Debug\net10.0\ref\Lucene.Net.dll
